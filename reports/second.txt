@@ -1,0 +1,53 @@
+StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_changed_body_rejected (test_api.ApiTests.test_changed_body_rejected) ... ok
+test_changed_method_rejected (test_api.ApiTests.test_changed_method_rejected) ... ok
+test_changed_path_rejected (test_api.ApiTests.test_changed_path_rejected) ... ok
+test_changed_query_rejected (test_api.ApiTests.test_changed_query_rejected) ... ok
+test_cipher_by_id_roundtrip (test_api.ApiTests.test_cipher_by_id_roundtrip) ... ok
+test_cipher_manual_text (test_api.ApiTests.test_cipher_manual_text) ... ok
+test_corrupted_json_returns_503 (test_api.ApiTests.test_corrupted_json_returns_503) ... ok
+test_create_get_change_delete (test_api.ApiTests.test_create_get_change_delete) ... ok
+test_duplicate_login_case_insensitive (test_api.ApiTests.test_duplicate_login_case_insensitive) ... ok
+test_empty_text (test_api.ApiTests.test_empty_text) ... ok
+test_failed_replace_preserves_old_file (test_api.ApiTests.test_failed_replace_preserves_old_file) ... ok
+test_history_isolated_and_clearable (test_api.ApiTests.test_history_isolated_and_clearable) ... ok
+test_id_not_reused (test_api.ApiTests.test_id_not_reused) ... ok
+test_identical_request_rejected (test_api.ApiTests.test_identical_request_rejected) ... ok
+test_invalid_cipher_payloads (test_api.ApiTests.test_invalid_cipher_payloads) ... ok
+test_invalid_login (test_api.ApiTests.test_invalid_login) ... ok
+test_invalid_nonce (test_api.ApiTests.test_invalid_nonce) ... ok
+test_invalid_timestamp (test_api.ApiTests.test_invalid_timestamp) ... ok
+test_json_persistence (test_api.ApiTests.test_json_persistence) ... ok
+test_list_category_filter (test_api.ApiTests.test_list_category_filter) ... ok
+test_login_after_logout (test_api.ApiTests.test_login_after_logout) ... ok
+test_login_rotates_key (test_api.ApiTests.test_login_rotates_key) ... ok
+test_logout_revokes_key (test_api.ApiTests.test_logout_revokes_key) ... ok
+test_missing_nonce (test_api.ApiTests.test_missing_nonce) ... ok
+test_missing_signature (test_api.ApiTests.test_missing_signature) ... ok
+test_only_original_text_can_be_edited (test_api.ApiTests.test_only_original_text_can_be_edited) ... ok
+test_password_cannot_equal_old (test_api.ApiTests.test_password_cannot_equal_old) ... ok
+test_password_change_revokes_key (test_api.ApiTests.test_password_change_revokes_key) ... ok
+test_registration (test_api.ApiTests.test_registration) ... ok
+test_same_nonce_for_different_users_allowed (test_api.ApiTests.test_same_nonce_for_different_users_allowed) ... ok
+test_same_nonce_on_different_request_rejected (test_api.ApiTests.test_same_nonce_on_different_request_rejected) ... ok
+test_timestamp_too_far_in_future (test_api.ApiTests.test_timestamp_too_far_in_future) ... ok
+test_timestamp_too_old (test_api.ApiTests.test_timestamp_too_old) ... ok
+test_unique_text_ids (test_api.ApiTests.test_unique_text_ids) ... ok
+test_user_data_isolation (test_api.ApiTests.test_user_data_isolation) ... ok
+test_weak_password (test_api.ApiTests.test_weak_password) ... ok
+test_wrong_old_password (test_api.ApiTests.test_wrong_old_password) ... ok
+test_wrong_password (test_api.ApiTests.test_wrong_password) ... ok
+test_wrong_signature (test_api.ApiTests.test_wrong_signature) ... ok
+test_english (test_cipher.CipherTests.test_english) ... ok
+test_invalid_key (test_cipher.CipherTests.test_invalid_key) ... ok
+test_mixed_alphabets_roundtrip (test_cipher.CipherTests.test_mixed_alphabets_roundtrip) ... ok
+test_non_letters_preserved_and_counted_in_key (test_cipher.CipherTests.test_non_letters_preserved_and_counted_in_key) ... ok
+test_russian_yo (test_cipher.CipherTests.test_russian_yo) ... ok
+test_wraparound (test_cipher.CipherTests.test_wraparound) ... ok
+test_zero_digit (test_cipher.CipherTests.test_zero_digit) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 1.997s
+
+OK
